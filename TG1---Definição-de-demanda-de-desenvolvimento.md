@@ -7,4 +7,4 @@
 * Identifique os principais critérios de qualidade para o produto
 * Avalie os riscos
 
-![Tela inicial](https://cdn.discordapp.com/attachments/901989144065105920/901989159466569729/unknown.png)
+![Canvas](https://cdn.discordapp.com/attachments/907035663264792649/948722192642867270/trab_show.png)
