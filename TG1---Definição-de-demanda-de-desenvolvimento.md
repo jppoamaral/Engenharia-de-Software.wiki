@@ -6,7 +6,7 @@
 
 * **Identifique os clientes, usuários e demais envolvidos/impactados com o produto** - Os clientes serão jovens de 14 anos e jovens adultos.
 
-* **Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto** - 
+* **Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto** - As principais etapas para construção deste produto será a estruturação do software do departamento de vendas, o sistema e a customização
 
 * **Descreva quais recursos a equipe dispõe para este desenvolvimento** - 
 Um ambiente de trabalho equipado com computadores para o desenvolvimento de software
