@@ -1,6 +1,6 @@
-* O problema ou oportunidade percebida - e-commerce de aparelhos eletrônicos
+* **O problema ou oportunidade percebida** - e-commerce de aparelhos eletrônicos
 
-* A razão ou justificativa para esta demanda - área em bastante crescimento e estável
+* **A razão ou justificativa para esta demanda** - área em bastante crescimento e estável
 
 * **A descrição sucinta do produto de software que será produzido** - é uma pagina na web que disponibilizará produtos eletrônicos com possíveis customizações
 
