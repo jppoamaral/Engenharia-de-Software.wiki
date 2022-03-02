@@ -1,5 +1,5 @@
-* O problema ou oportunidade percebida
-* A razão ou justificativa para esta demanda
+* O problema ou oportunidade percebida - e-commerce de aparelhos eletronicos
+* A razão ou justificativa para esta demanda - área em bastante crescimento e estavel
 * A descrição sucinta do produto de software que será produzido
 * Identifique os clientes, usuários e demais envolvidos/impactados com o produto
 * Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto
