@@ -7,7 +7,7 @@
 # **Nome:** Tabela dos Requisitos
 
 **Número do requisito** | **Descrição** | **Classificação** | **Dependências** | **Esforço** | **Relevância** | **Risco**
-:--------: | :----- | :------ | :------ | :------ | :------ | :------
+:--------: | :----- | :-----: | :------ | :------ | :------ | :------
 01 | . | . | RF | . | . | . |
 02 | . | . | RF | . | . | . |
 03 | . | . | RF | . | . | . |
