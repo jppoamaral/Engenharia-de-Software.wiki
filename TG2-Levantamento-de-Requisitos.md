@@ -17,6 +17,6 @@
 07 | O site tem um som enquanto o usuário pesquisa os produtos                                | RNF|  Nenhuma  | Baixo | Baixo |  Baixo|
 08 | O sistema consulta tabelas complementares no banco de dados para classificar o produto com sua categoria | RF | Nenhuma  | Alto| Média | Alto      |
 09 | O sistema calcula o frete do cliente mediante ao seu CEP                                 | RF |   01      | Médio |  Alto| Médio |
-10 | O usuário faz a requisição de customização                                               | RF |  08 | .     | Médio    | Médio       |Médio 
+10 | O usuário faz a requisição de customização                                               | RF |  08 |  Médio     | Médio    | Médio       |
 11 | Em diferentes setores do site utiliza-se uma cor diferente                               | RNF|   Nenhuma  | Baixo | Baixo| Baixo |
 
