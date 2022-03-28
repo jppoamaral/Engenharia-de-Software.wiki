@@ -4,11 +4,11 @@
 * **Nome:** Nicolas de Barros                       **Tia:** 32070837
 * **Nome:** Thiago de Oliveira Aguirre              **Tia:** 32089589
 
-# **Nome:** Tabela dos Requisitos
+# **Nome:** 
 
 **Número do requisito** | **Descrição** | **Classificação** | **Dependências** | **Esforço** | **Relevância** | **Risco**
 :--------: | :----- | :----- | :------: | :------ | :------ | :------
-01 | . | . | RF | . | . | . |
+01 | O cliente fará um cadastro no site | . | RF | . | . | . |
 02 | . | . | RF | . | . | . |
 03 | . | . | RF | . | . | . |
 04 | . | . | RF | . | . | . |
