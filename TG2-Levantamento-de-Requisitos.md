@@ -4,7 +4,7 @@
 * **Nome:** Nicolas de Barros                       **Tia:** 32070837
 * **Nome:** Thiago de Oliveira Aguirre              **Tia:** 32089589
 
-# **Nome:** 
+# **Tabela** 
 
 **Número do requisito** | **Descrição** | **Classificação** | **Dependências** | **Esforço** | **Relevância** | **Risco**
 :--------: | :----- | :----- | :------: | :------ | :------ | :------
