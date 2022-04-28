@@ -16,9 +16,9 @@
 
 * Caso de uso
 
-![Caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969054474951868457/diagrama.drawio.png)
+![Caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969055577454034984/caso_uso.jpg)
 
-[caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969054474951868457/diagrama.drawio.png)
+[caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969055577454034984/caso_uso.jpg)
 
 ## Elabore o diagrama de classes para o sistema do projeto em desenvolvimento.
 ## Elabore pelo menos uma especificação de caso de uso completa (utilize o diagrama de caso de uso construído anteriormente).
