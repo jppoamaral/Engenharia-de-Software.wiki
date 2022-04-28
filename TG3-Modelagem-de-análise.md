@@ -53,4 +53,8 @@
  2°         | Departamento de vendas
  3°         | Departamento de customização
 
+## Diagrama de Classes
 
+![Diagrama de caso](https://cdn.discordapp.com/attachments/907035663264792649/969327902913069126/unknown.png)
+
+[Diagrama de Classes](https://cdn.discordapp.com/attachments/907035663264792649/969327902913069126/unknown.png)
