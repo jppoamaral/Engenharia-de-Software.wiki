@@ -13,13 +13,6 @@
  | R3     | Para efetuar uma compra, terá que efetuar o cadastro no site. |
  | R4     | O fornecedor envia a customização que será feitas por terceiros. E depois eles enviam para as transportadoras. |
 
-* Histórico da Revisão
-
- Data       | Versão | Descrição                | Autor
- :--:       | :----: | :-------:                | :---:
- 28/04/2022 |   1.0  | Especificação de Cenário | Thiago De oliveira Aguirre
- 
-
 * Caso de uso
 
 ![Caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969290160346910760/unknown.png)
