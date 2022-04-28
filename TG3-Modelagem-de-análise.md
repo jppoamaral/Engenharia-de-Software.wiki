@@ -11,7 +11,7 @@
 
  Data       | Versão | Descrição                | Autor
  :--:       | :----: | :-------:                | :---:
- 16/04/2022 |   1.0  | Especificação de Cenário | Thiago De oliveira Aguirre
+ 28/04/2022 |   1.0  | Especificação de Cenário | Thiago De oliveira Aguirre
  
 
 * Caso de uso
