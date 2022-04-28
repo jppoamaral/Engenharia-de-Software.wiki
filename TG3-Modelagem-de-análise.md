@@ -20,6 +20,22 @@
 
 [caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969055577454034984/caso_uso.jpg)
 
+# Dicionário de dados
+## Atores
+
+* **Cliente:** Faz, paga e recebe o Pedido;
+* **Departamento de Vendas:** Registra o Pedido no Sistema e recebe o pagamento;
+* **Empresa :** Realiza a customização do pedido e retorna o produto para o Departamento de Vendas;
+
+## Hierarquia de processos
+
+ Hierarquia | Atores
+ ----       | -------
+ 1°         | Cliente
+ 2°         | Departamento de vendas
+ 3°         | Departamento de customização
+
+
 ## Elabore o diagrama de classes para o sistema do projeto em desenvolvimento.
 ## Elabore pelo menos uma especificação de caso de uso completa (utilize o diagrama de caso de uso construído anteriormente).
 ## Elabore o diagrama de sequência do caso de uso especificado.
