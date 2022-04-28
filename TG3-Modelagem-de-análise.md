@@ -31,7 +31,7 @@
 
 ![Fluxo principal](https://cdn.discordapp.com/attachments/907035663264792649/910324556248530984/unknown.png)
 
-## Caso de uso
+## Diagrama de caso de uso
 
 ![Caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969290160346910760/unknown.png)
 
