@@ -1,3 +1,9 @@
+* Histórico da Revisão
+
+ Data       | Versão | Descrição                | Autor
+ :--:       | :----: | :-------:                | :---:
+ 28/04/2022 |   1.0  | Especificação de Cenário | Thiago De oliveira Aguirre
+
 * Regras De Negócio
 
  | Número | Regras de Negocio
