@@ -1,8 +1,9 @@
-### Elabore o diagrama de classes para o sistema do projeto em desenvolvimento.
+## Elabore o diagrama de classes para o sistema do projeto em desenvolvimento.
 
 
-### Elabore pelo menos uma especificação de caso de uso completa (utilize o diagrama de caso de uso construído anteriormente).
-## Regras De Negócio
+## Elabore pelo menos uma especificação de caso de uso completa (utilize o diagrama de caso de uso construído anteriormente).
+
+* Regras De Negócio
  | Número | Regras de Negocio
  |:-----------:| ----
  |   R1   | Os produtos só serão enviados para as transportadoras mediante ao enfatuamento do pagamento feito pelo usuário e a validação feita pelo sistema.  | 
@@ -10,4 +11,4 @@
  | R3     | Para efetuar uma compra, terá que efetuar o cadastro no site. |
  | R4     | O fornecedor envia a customização que será feitas por terceiros. E depois eles enviam para as transportadoras. |
 
-### Elabore o diagrama de sequência do caso de uso especificado.
+## Elabore o diagrama de sequência do caso de uso especificado.
