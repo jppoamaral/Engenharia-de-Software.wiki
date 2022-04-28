@@ -23,9 +23,10 @@
 # Dicionário de dados
 ## Atores
 
-* **Cliente:** Faz, paga e recebe o Pedido;
-* **Departamento de Vendas:** Registra o Pedido no Sistema e recebe o pagamento;
-* **Empresa :** Realiza a customização do pedido e retorna o produto para o Departamento de Vendas;
+* **Cliente:** Realiza Pedido e faz o pagamento dele;
+* **Empresa:** Verifica o pagamento do produto, aprova ou não este pagamento. Se aprovado, o produto é encaminhado à transportadora.;
+* **Departamento de vendas :** Realiza a customização do pedido e retorna o produto para o Departamento de Vendas;
+* **Transportadora :** Recebe o produto, realiza o transporte dos produtos no tempo estipulado pelo cliente
 
 ## Hierarquia de processos
 
