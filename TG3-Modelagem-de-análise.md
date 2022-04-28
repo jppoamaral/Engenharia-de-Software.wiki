@@ -13,6 +13,20 @@
  | R3     | Para efetuar uma compra, terá que efetuar o cadastro no site. |
  | R4     | O fornecedor envia a customização que será feitas por terceiros. E depois eles enviam para as transportadoras. |
 
+* Caso de Realizar pedido 
+
+ | Identificador       | UC001| 
+ |:----:               | :-------
+ |Nome                 | Realizar pedido
+ |Atores               | Cliente
+ |Sumário              | Permitir que o cliente realize pedidos no sistema 
+ |Complexidade         | Alta
+ |Regras do Negócio    | R1, R2 e R3
+ |Pré-Condição         | ter uma conta cadastrada no sistema e uma forma de pagamento 
+ |Pós-Condição         |  Compra do produto registrada no sistema
+ Pontos de Inclusão | Não há
+ Pontos de exclusão | Não há
+
 * Caso de uso
 
 ![Caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969290160346910760/unknown.png)
