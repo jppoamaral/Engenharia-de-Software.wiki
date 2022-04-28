@@ -1,8 +1,3 @@
-## Elabore o diagrama de classes para o sistema do projeto em desenvolvimento.
-
-
-## Elabore pelo menos uma especificação de caso de uso completa (utilize o diagrama de caso de uso construído anteriormente).
-
 * Regras De Negócio
 
  | Número | Regras de Negocio
@@ -19,4 +14,6 @@
  16/04/2022 |   1.0  | Especificação de Cenário | Thiago De oliveira Aguirre
  
 
+## Elabore o diagrama de classes para o sistema do projeto em desenvolvimento.
+## Elabore pelo menos uma especificação de caso de uso completa (utilize o diagrama de caso de uso construído anteriormente).
 ## Elabore o diagrama de sequência do caso de uso especificado.
