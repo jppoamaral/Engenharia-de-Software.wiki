@@ -16,9 +16,9 @@
 
 * Caso de uso
 
-![Caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969055577454034984/caso_uso.jpg)
+![Caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969290160346910760/unknown.png)
 
-[caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969055577454034984/caso_uso.jpg)
+[caso de uso](https://cdn.discordapp.com/attachments/907035663264792649/969290160346910760/unknown.png)
 
 # Dicionário de dados
 ## Atores
