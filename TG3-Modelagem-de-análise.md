@@ -59,6 +59,8 @@
 
 [Diagrama de Classes](https://cdn.discordapp.com/attachments/907035663264792649/969327902913069126/unknown.png)
 
+## Diagrama de Sequência dos Casos
+
 ![Diagrama de Sequência dos Casos](https://cdn.discordapp.com/attachments/907035663264792649/912543096162648074/unknown.png)
 
 [Diagrama de Sequência dos Casos](https://cdn.discordapp.com/attachments/907035663264792649/912543096162648074/unknown.png)
